@@ -2,8 +2,8 @@
 
 # internacia-db release baked into the image; CI's smoke tests run against the same file.
 # scripts/data_bump.py (data-bump.yml) moves both when internacia-db releases.
-ARG INTERNACIA_DB_VERSION=4.4.0
-ARG INTERNACIA_DB_SHA256=c2f223eab2021cd48670f5ddc5a42194d5fe17fa3e632a67817778f600455952
+ARG INTERNACIA_DB_VERSION=5.4.0
+ARG INTERNACIA_DB_SHA256=cf1d6e5599f6b8a97a1e7e6b0c3539276fdd78cd0cfd3296b40c0ab6abe0eb83
 ARG PYTHON_VERSION=3.12
 
 FROM debian:bookworm-slim AS data
